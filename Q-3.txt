@@ -1,0 +1,10 @@
+<?php
+$items = ["Pen" => 20, "Notebook" => 15, "Eraser" => 10];
+foreach ($items as $item => $qty) {
+    if ($qty < 15) {
+        echo "Restock needed for: $item<br>";
+    } else {
+        echo "$item is sufficiently stocked.<br>";
+    }
+}
+?>
